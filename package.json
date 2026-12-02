@@ -1,0 +1,25 @@
+{
+  "name": "genai-assignments",
+  "version": "1.0.0",
+  "description": "AI Engineering Week 1 assignments",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:01": "node 01-customer-support/server.js",
+    "test:01": "node 01-customer-support/test-requests.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.9",
+    "zod": "^4.6.7"
+  }
+}
