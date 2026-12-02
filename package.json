@@ -13,7 +13,10 @@
     "test:03": "node 03-career-research/test-requests.js",
     "start:04": "node 04-university-helpdesk/server.js",
     "test:04": "node 04-university-helpdesk/test-requests.js",
-    "check:04": "node 04-university-helpdesk/tool-check.js"
+    "check:04": "node 04-university-helpdesk/tool-check.js",
+    "start:05": "node 05-expense-assistant/server.js",
+    "test:05": "node 05-expense-assistant/test-requests.js",
+    "check:05": "node 05-expense-assistant/check-calculations.js"
   },
   "keywords": [],
   "author": "",
