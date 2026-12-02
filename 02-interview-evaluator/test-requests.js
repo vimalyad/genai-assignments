@@ -12,7 +12,13 @@ const cases = [
   { name: "Bonus: with reference answer", body: { topic: "Node.js", difficulty: "intermediate", question: "What is the event loop?", candidateAnswer: "It lets Node run async code by picking callbacks from a queue when the call stack is empty.", referenceAnswer: "The event loop lets single-threaded Node.js perform non-blocking I/O: when the call stack is empty it takes callbacks from queues in phases (timers, pending, poll, check, close), and runs microtasks (promises, process.nextTick) between them." } },
 ];
 
-for (const c of cases) {
+// Free-tier Gemini allows ~15 requests/minute, so requests are spaced out.
+// Override with DELAY_MS=0.
+const DELAY_MS = Number(process.env.DELAY_MS ?? 5000);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+for (const [i, c] of cases.entries()) {
+  if (i > 0) await wait(DELAY_MS);
   const res = await fetch(`${BASE}/interview/evaluate`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },

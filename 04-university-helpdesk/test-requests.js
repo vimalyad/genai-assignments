@@ -13,7 +13,13 @@ const prompts = [
   "", // expect 400
 ];
 
-for (const prompt of prompts) {
+// Free-tier Gemini allows ~15 requests/minute, so requests are spaced out.
+// Override with DELAY_MS=0.
+const DELAY_MS = Number(process.env.DELAY_MS ?? 10000);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+for (const [i, prompt] of prompts.entries()) {
+  if (i > 0) await wait(DELAY_MS);
   const res = await fetch(`${BASE}/helpdesk/chat`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
