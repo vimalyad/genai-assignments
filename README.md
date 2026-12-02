@@ -12,6 +12,7 @@ Six backend applications built with **Node.js, Express, Gemini, LangChain, Tavil
 | 06 | [AI Shopping Advisor](06-shopping-advisor/) | `POST /shopping/chat` | Custom tools + Tavily | 3006 |
 
 Each folder has its own README with endpoint docs, design notes and test results.
+Screenshots, responses and tool-execution logs from real runs are in [test-results/](test-results/).
 
 ## Setup
 
