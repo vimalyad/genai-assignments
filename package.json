@@ -10,7 +10,10 @@
     "start:02": "node 02-interview-evaluator/server.js",
     "test:02": "node 02-interview-evaluator/test-requests.js",
     "start:03": "node 03-career-research/server.js",
-    "test:03": "node 03-career-research/test-requests.js"
+    "test:03": "node 03-career-research/test-requests.js",
+    "start:04": "node 04-university-helpdesk/server.js",
+    "test:04": "node 04-university-helpdesk/test-requests.js",
+    "check:04": "node 04-university-helpdesk/tool-check.js"
   },
   "keywords": [],
   "author": "",
