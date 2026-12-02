@@ -18,8 +18,8 @@ Each folder has its own README with endpoint docs, design notes and test results
 Requires Node.js 20+.
 
 ```bash
-git clone https://github.com/vimalyad/genai-assigments.git
-cd genai-assigments
+git clone https://github.com/vimalyad/genai-assignments.git
+cd genai-assignments
 npm install
 cp .env.example .env
 ```
