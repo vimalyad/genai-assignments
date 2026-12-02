@@ -16,7 +16,10 @@
     "check:04": "node 04-university-helpdesk/tool-check.js",
     "start:05": "node 05-expense-assistant/server.js",
     "test:05": "node 05-expense-assistant/test-requests.js",
-    "check:05": "node 05-expense-assistant/check-calculations.js"
+    "check:05": "node 05-expense-assistant/check-calculations.js",
+    "start:06": "node 06-shopping-advisor/server.js",
+    "test:06": "node 06-shopping-advisor/test-requests.js",
+    "check:06": "node 06-shopping-advisor/check-catalog.js"
   },
   "keywords": [],
   "author": "",
