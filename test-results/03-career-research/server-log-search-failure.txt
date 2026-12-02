@@ -1,0 +1,6 @@
+Career research assistant running on http://localhost:3003
+[search] simulated failure for query: Backend Developer fresher job requirements skills India 2026 Node.js MongoDB
+[search] simulated failure for query: Node js backend developer fresher skills demand India
+[career] tool calls this request: 2
+[career]   -> tavily_search {"query":"Backend Developer fresher job requirements skills India 2026 Node.js MongoDB"}
+[career]   -> tavily_search {"query":"Node js backend developer fresher skills demand India"}

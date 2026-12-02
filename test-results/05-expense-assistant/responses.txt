@@ -1,0 +1,63 @@
+
+=== "How much have I spent?" -> HTTP 200
+You have spent INR 13,500 this month.
+
+=== "How much did I spend on food?" -> HTTP 200
+You spent INR 2,200 on food this month.
+
+=== "Which category is highest?" -> HTTP 200
+Your highest spending category is **shopping** at **INR 5,500**.
+
+=== "How much budget remains?" -> HTTP 200
+Your monthly budget is INR 20,000, and you have spent INR 13,500 so far. 
+
+**Remaining budget:** INR 6,500.
+
+=== "Can I spend another INR 8,000?" -> HTTP 200
+**Data:**
+- Monthly Budget: INR 20,000
+- Total Spent: INR 13,500
+- Remaining Budget: INR 6,500
+- Proposed Spend: INR 8,000
+- Remaining After Purchase: INR -1,500
+- Fits in Budget: No (exceeds budget by INR 1,500)
+
+**Suggestion:**
+No, spending another INR 8,000 will exceed your monthly budget by INR 1,500. If you want to make this purchase, you would need to cut back on other expenses or skip it for this month to stay within your INR 20,000 limit.
+
+=== "How can I reduce expenses?" -> HTTP 200
+Based on your monthly expense breakdown:
+
+* **Shopping:** INR 5,500 (Highest)
+* **Food:** INR 2,200
+* **Entertainment:** INR 2,200
+* **Travel:** INR 1,800
+* **Utilities:** INR 1,800
+
+### Suggestions to Reduce Expenses
+
+* **Cut Back on Shopping:** Since shopping is your highest expense at INR 5,500, setting a strict monthly limit for non-essential purchases could yield the biggest savings.
+* **Review Entertainment and Food:** Your spending on food and entertainment are both at INR 2,200. Reducing dining out or cutting back on subscription services/outings could free up extra cash.
+
+=== "How much did I spend on rent?" -> HTTP 200
+You have no expenses recorded for rent. The categories that currently have recorded expenses are: food, travel, shopping, entertainment, and utilities.
+
+=== "Where am I spending the most money and how much budget is left?" -> HTTP 200
+**Facts from your data:**
+* You are spending the most money on **shopping** (INR 5,500).
+* Your remaining budget is **INR 6,500** out of a total budget of INR 20,000 (total spent: INR 13,500).
+
+**Suggestion:**
+Since shopping is your highest expense category, you could look for ways to reduce discretionary purchases there (such as clothes or gadgets) to preserve your remaining INR 6,500 for the rest of the month.
+
+=== "   " -> HTTP 400
+{"error":"prompt must be a non-empty string"}
+
+=== "Add a food expense of INR 300." -> HTTP 200
+Authorization is required to add this expense, so nothing was saved. Please resend the request and confirm that you would like to add the expense.
+
+=== "Add a food expense of INR 300. [confirmAddExpense=true]" -> HTTP 200
+I have recorded a food expense of INR 300.
+
+=== "How much did I spend on food now?" -> HTTP 200
+You have spent INR 2,500 on food this month.

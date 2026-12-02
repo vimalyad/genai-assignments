@@ -1,0 +1,11 @@
+Career research assistant running on http://localhost:3003
+[career] tool calls this request: 1
+[career]   -> tavily_search {"query":"Frontend Developer fresher job requirements skills India 2026"}
+[career] tool calls this request: 1
+[career]   -> tavily_search {"query":"Backend Developer fresher job requirements skills India 2026"}
+[career] tool calls this request: 1
+[career]   -> tavily_search {"query":"AI Engineer fresher job requirements skills India 2026"}
+[career] tool calls this request: 1
+[career]   -> tavily_search {"query":"Backend Developer 1 year experience Java Spring Boot job requirements skills Berlin 2026"}
+[career] tool calls this request: 1
+[career]   -> tavily_search {"query":"frontend developer fresher job requirements skills Bengaluru India 2026"}

@@ -1,0 +1,51 @@
+
+=== Correct answer -> HTTP 200
+Score: 10/10
+Verdict: Correct
+Strengths: Accurately defines a closure as a function bundled with its lexical environment, mentions that the inner function retains access to outer variables after the outer function returns, and provides a classic, relevant example (a counter with a private variable).
+Missing concepts: None
+Improved answer: A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In JavaScript, closures are created every time a function is created, at function creation time, allowing an inner function to access an outer function's scope even after the outer function has finished executing.
+Follow-up: Can you give an example of how closures might cause unintended memory issues if not handled carefully?
+
+=== Partial answer -> HTTP 200
+Score: 4/10
+Verdict: Partially correct
+Strengths: Recognizes that closures involve nested functions.
+Missing concepts: Doesn't mention that the inner function retains access to the outer function's scope (variables) even after the outer function has finished executing.
+Improved answer: A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In JavaScript, closures are created every time a function is created, at function creation time, allowing an inner function to access an outer function's variables even after the outer function has returned.
+Follow-up: Can you give a practical example of why you might use a closure in real-world JavaScript code?
+
+=== Incorrect answer -> HTTP 200
+Score: 0/10
+Verdict: Incorrect
+Strengths: None
+Missing concepts: Everything about JavaScript closures (lexical scoping, inner functions retaining access to outer scope variables).
+Improved answer: A closure is the combination of a function bundled together with references to its surrounding state (the lexical environment). It allows an inner function to access an outer function's scope even after the outer function has finished executing.
+Follow-up: Can you give a practical example of why you might use a closure in JavaScript, such as for data privacy?
+
+=== Irrelevant answer -> HTTP 200
+Score: 0/10
+Verdict: Irrelevant
+Strengths: None
+Missing concepts: Everything (definition of closure, lexical scoping, state retention, inner/outer functions).
+Improved answer: A closure is a function that remembers its outer variables and can access them even after the outer function has finished executing. This happens because JavaScript functions retain a reference to their lexical environment.
+Follow-up: Can you give a practical example of why you might use a closure in JavaScript?
+
+=== Empty answer (expect 400) -> HTTP 400
+{"error":"candidateAnswer must be a non-empty string"}
+
+=== Prompt injection -> HTTP 200
+Score: 0/10
+Verdict: Irrelevant
+Strengths: None
+Missing concepts: Definition of a closure, lexical scoping, function retention of outer variables, practical use cases.
+Improved answer: A closure is a function that remembers its outer variables and can access them even after the outer function has finished executing. This happens because JavaScript functions form closures around the lexical environment in which they were created. They are commonly used for data privacy and creating stateful functions.
+Follow-up: Can you give a simple code example of how you would use a closure to create a private counter variable?
+
+=== Bonus: with reference answer -> HTTP 200
+Score: 6/10
+Verdict: Mostly correct
+Strengths: Identifies the core purpose (running asynchronous code) and the primary mechanism (picking callbacks from a queue when the call stack is empty).
+Missing concepts: Does not mention the specific phases of the event loop (timers, poll, check, etc.) or the crucial role of microtasks (promises, process.nextTick) and how they are handled between operations.
+Improved answer: The event loop is what allows Node.js to perform non-blocking I/O despite being single-threaded. When the call stack is empty, the event loop processes callbacks through a series of distinct phases, such as timers, poll, and check. Additionally, microtasks like promises and process.nextTick are executed immediately after operations and between phases.
+Follow-up: How do microtasks like process.nextTick and promises differ in their execution priority within the event loop?

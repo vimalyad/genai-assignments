@@ -1,0 +1,26 @@
+lookup('attendance')   {
+  found: true,
+  topic: 'attendance',
+  information: 'Students must maintain a minimum attendance of 75%.'
+}
+lookup('  Library ')   {
+  found: true,
+  topic: 'library',
+  information: 'The library is open from 8 AM to 10 PM.'
+}
+lookup('exam')         {
+  found: true,
+  topic: 'examination',
+  information: 'End-term examinations begin on December 15.'
+}
+lookup('hostel')       {
+  found: false,
+  topic: 'hostel',
+  message: 'No university information found for this topic.'
+}
+[tool] get_university_information("fees") -> found=true
+
+tool.invoke({ topic: 'fees' })    {"found":true,"topic":"fees","information":"The semester fee payment deadline is December 5."}
+[tool] get_university_information("wifi") -> found=false
+tool.invoke({ topic: 'wifi' })    {"found":false,"topic":"wifi","message":"No university information found for this topic."}
+tool.invoke({ topic: 42 })   rejected by Zod schema: Received tool input did not match expected schema
